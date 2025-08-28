@@ -6,7 +6,7 @@
 # Maintainer: Your Name <youremail@domain.com>
 pkgname=fr-perso
 pkgver=0.3
-pkgrel=1
+pkgrel=2
 epoch=
 pkgdesc="improved fr keymap"
 arch=("any")
@@ -29,6 +29,6 @@ noextract=()
 md5sums=('9f72b91363625c4f36c131e8fdbf4f22')
 
 package() {
-   mkdir "$pkgdir/usr/share/X11/xkb/symbols/" -p
-	install -m 755 "$srcdir/fr_perso" "$pkgdir/usr/share/X11/xkb/symbols/"
+   mkdir "$pkgdir/usr/share/xkeyboard-config-2/symbols/" -p
+	install -m 755 "$srcdir/fr_perso" "$pkgdir/usr/share/xkeyboard-config-2/symbols/"
 }

@@ -61,12 +61,14 @@ alias  vipyw='/bin/vim  -c "NERDTree" `find . \( -iname .git -o -iname node_modu
 alias  vimjs='/bin/nvim -c "NERDTree" `find . \( -iname .git -o -iname node_modules \) -prune -o -iname '"'"'*.js'"'"' -o -iname '"'"'*.vue'"'"' -print`'
 alias   vijs='/bin/vim  -c "NERDTree" `find . \( -iname .git -o -iname node_modules \) -prune -o -iname '"'"'*.js'"'"' -o -iname '"'"'*.vue'"'"' -print`'
 alias vimdir='/bin/nvim -c "NERDTree"'
+alias   vimp='/bin/nvim -c "lua vim.schedule(function()require'"'"'pr0ject'"'"'.telescope_projects()end)"'
 alias  vidir='/bin/vim  -c "NERDTree"'
 alias  vimss='/bin/nvim -S _me_vimsession.vim'
 alias   viss='/bin/vim  -S _me_vimsession.vim'
 alias socovimdir='/bin/nvim --cmd "let g:config_flavor=\"socotec\"" -c "NERDTree"'
 
 alias py='python'
+alias pym='python -m'
 alias ipy='ipython'
 alias py-='python -i'
 alias ipy-='ipython -i'
@@ -76,6 +78,9 @@ alias dpy='python -m pdb -c continue'
 alias gdbv='gdb -tui -iex vgdb'
 
 alias ku='kubectl --kubeconfig=kubeconfig'
+
+# rsync run alias with nice defaults (continue support, checksum, copy symlink not existing)
+alias r5='rsync -avhP --inplace --checksum --safe-links --copy-unsafe-links'
 
 # by-pass PEP 668
 export PIP_BREAK_SYSTEM_PACKAGES=1
@@ -97,6 +102,11 @@ export PATH=${PATH}:${NETKIT_HOME}/bin:${HOME}/.gem/ruby/2.1.0/bin
 export TERM='konsole-256color'
 
 
+#Lua
+#LUA_PATH=
+#LUA_CPATH=
+#PATH=
+eval $(luarocks path --bin)
 
 #Java
 export _JAVA_OPTIONS='  -Dawt.useSystemAAFontSettings=on
