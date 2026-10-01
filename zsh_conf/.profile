@@ -52,20 +52,18 @@ alias vi='/bin/vim'
 alias vim='/bin/nvim'
 alias pevim='pipenv run nvim'
 
-alias cpcv='xclip -selection clipboard'
-
-alias  vimpy='/bin/nvim -c "NERDTree" `find . \( -iname .git -o -iname node_modules \) -prune -o -iname '"'"'*.py'"'"' -print`' 
-alias   vipy='/bin/vim  -c "NERDTree" `find . \( -iname .git -o -iname node_modules \) -prune -o -iname '"'"'*.py'"'"' -print`'
-alias vimpyw='/bin/nvim -c "NERDTree" `find . \( -iname .git -o -iname node_modules \) -prune -o -iname '"'"'*.py'"'"' -o -iname '"'"'*.html'"'"' -print `'
-alias  vipyw='/bin/vim  -c "NERDTree" `find . \( -iname .git -o -iname node_modules \) -prune -o -iname '"'"'*.py'"'"' -o -iname '"'"'*.html'"'"' -print `'
-alias  vimjs='/bin/nvim -c "NERDTree" `find . \( -iname .git -o -iname node_modules \) -prune -o -iname '"'"'*.js'"'"' -o -iname '"'"'*.vue'"'"' -print`'
-alias   vijs='/bin/vim  -c "NERDTree" `find . \( -iname .git -o -iname node_modules \) -prune -o -iname '"'"'*.js'"'"' -o -iname '"'"'*.vue'"'"' -print`'
-alias vimdir='/bin/nvim -c "NERDTree"'
+alias  vimpy='/bin/nvim -c "FileTreeOpen" `find . \( -iname .git -o -iname node_modules \) -prune -o -iname '"'"'*.py'"'"' -print`' 
+alias   vipy='/bin/vim  -c "FileTreeOpen" `find . \( -iname .git -o -iname node_modules \) -prune -o -iname '"'"'*.py'"'"' -print`'
+alias vimpyw='/bin/nvim -c "FileTreeOpen" `find . \( -iname .git -o -iname node_modules \) -prune -o -iname '"'"'*.py'"'"' -o -iname '"'"'*.html'"'"' -print `'
+alias  vipyw='/bin/vim  -c "FileTreeOpen" `find . \( -iname .git -o -iname node_modules \) -prune -o -iname '"'"'*.py'"'"' -o -iname '"'"'*.html'"'"' -print `'
+alias  vimjs='/bin/nvim -c "FileTreeOpen" `find . \( -iname .git -o -iname node_modules \) -prune -o -iname '"'"'*.js'"'"' -o -iname '"'"'*.vue'"'"' -print`'
+alias   vijs='/bin/vim  -c "FileTreeOpen" `find . \( -iname .git -o -iname node_modules \) -prune -o -iname '"'"'*.js'"'"' -o -iname '"'"'*.vue'"'"' -print`'
+alias vimdir='/bin/nvim -c "FileTreeOpen"'
 alias   vimp='/bin/nvim -c "lua vim.schedule(function()require'"'"'pr0ject'"'"'.telescope_projects()end)"'
-alias  vidir='/bin/vim  -c "NERDTree"'
+alias  vidir='/bin/vim  -c "FileTreeOpen"'
 alias  vimss='/bin/nvim -S _me_vimsession.vim'
 alias   viss='/bin/vim  -S _me_vimsession.vim'
-alias socovimdir='/bin/nvim --cmd "let g:config_flavor=\"socotec\"" -c "NERDTree"'
+alias socovimdir='/bin/nvim --cmd "let g:config_flavor=\"socotec\"" -c "FileTreeOpen"'
 
 alias py='python'
 alias pym='python -m'
@@ -137,7 +135,7 @@ export NPM_PACKAGES="${HOME}/.npm-packages"
 
 export PATH="$NPM_PACKAGES/bin:$PATH"
 
-export PATH=${HOME}/.local/bin:$PATH
+export PATH=${HOME}/.local/bin:${HOME}/go/bin:$PATH
 
 # pnpm
 export PNPM_HOME="/home/leo/.local/share/pnpm"
