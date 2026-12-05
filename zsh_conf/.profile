@@ -149,5 +149,7 @@ export CPLUS_INCLUDE_PATH=${HOME}/.local/include:CPLUS_INCLUDE_PATH
 #Ocaml
 [[ ! -r /home/leo/.opam/opam-init/init.zsh ]] || source /home/leo/.opam/opam-init/init.zsh  > /dev/null 2> /dev/null
 
+export CLAUDE_CONFIG_DIR=${HOME}/.claude/.claude
+
 
 
