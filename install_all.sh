@@ -3,6 +3,8 @@
 set -x
 set -v
 
+git submodule update --init --recursive
+
 o=`pwd`
 
 bash ./install_base_home.sh
