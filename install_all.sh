@@ -8,7 +8,7 @@ if [ -z "${NVIM_PLUGINS_DEPS_OK:-}" ]; then
   export NVIM_PLUGINS_DEPS_OK=1
 fi
 
-git submodule update --init --recursive
+git submodule update --init --recursive || (echo "git submodule init failed" && exit 2)
 
 o=`pwd`
 
