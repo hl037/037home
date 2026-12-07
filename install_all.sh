@@ -3,12 +3,12 @@
 set -x
 set -v
 
+git submodule update --init --recursive || (echo "git submodule init failed" && exit 2)
+
 if [ -z "${NVIM_PLUGINS_DEPS_OK:-}" ]; then
   "$(dirname "$(realpath "$0")")/check_deps.py" || exit $?
   export NVIM_PLUGINS_DEPS_OK=1
 fi
-
-git submodule update --init --recursive || (echo "git submodule init failed" && exit 2)
 
 o=`pwd`
 
