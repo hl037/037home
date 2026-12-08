@@ -1,4 +1,4 @@
 [submodule ".vim"]
 	path = .vim
-	url = https://gitea.leo-flaventin.com/hl037/vimrc.git
+	url = https://github.com/hl037/hl037-vimrc.git
   branch = master
